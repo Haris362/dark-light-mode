@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dark-light-mode.git/static/css/main.1ab1be76.css",
+    "main.js": "/dark-light-mode.git/static/js/main.68697c70.js",
+    "static/js/453.66a47143.chunk.js": "/dark-light-mode.git/static/js/453.66a47143.chunk.js",
+    "index.html": "/dark-light-mode.git/index.html",
+    "main.1ab1be76.css.map": "/dark-light-mode.git/static/css/main.1ab1be76.css.map",
+    "main.68697c70.js.map": "/dark-light-mode.git/static/js/main.68697c70.js.map",
+    "453.66a47143.chunk.js.map": "/dark-light-mode.git/static/js/453.66a47143.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1ab1be76.css",
+    "static/js/main.68697c70.js"
+  ]
+}
